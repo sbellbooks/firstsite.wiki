@@ -1,1 +1,1 @@
-SVG icons for social media etc. 
+[SVG icons for social media etc. ]([svg-icons-social])
