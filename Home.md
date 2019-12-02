@@ -1,1 +1,1 @@
-[SVG icons for social media etc. ]([svg-icons-social])
+[SVG icons for social media etc. ](https://github.com/sbellbooks/firstsite/wiki/SVG-Icons-for-Social-Media)
