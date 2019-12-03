@@ -8,6 +8,6 @@ For example, if your css files are static/css/custom.css and static/css/custom2.
     [params]
       custom_css = ["css/custom.css","css/custom2.css"]
 
-More specifically: 
+Specific instances: 
 
-Adding custom style sheets to deal with MailChimp embedded forms. 
+Adding custom style sheets to [deal with MailChimp embedded forms.](https://github.com/sbellbooks/firstsite/wiki/Dealing-with-Mailchimp-embedded-forms) 
