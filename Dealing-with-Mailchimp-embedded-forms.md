@@ -1,0 +1,1 @@
+If the embedded form exhorts you to include a link tag in your head file, you instead need to import the style sheet into a custom .css file following the instructions here. Then any styles included in the embedded form follow the imports, and your modifications follow the mailchimp styles and override them. 
