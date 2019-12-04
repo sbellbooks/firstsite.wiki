@@ -1,18 +1,20 @@
-Obtained icons from [here.](https://insights.bookbub.com/bookbub-follow-bookmark-buttons-for-authors-websites/)
+Obtain icons from [here.](https://insights.bookbub.com/bookbub-follow-bookmark-buttons-for-authors-websites/)
 
-Used [this](https://image.online-convert.com/convert-to-svg)
+Use [this](https://image.online-convert.com/convert-to-svg)
  to convert icons from PNG to SVG. 
 
 Change filename to socialmedianame.svg
 
-Dropped SVG files into /layouts/partials/svg
+Drop SVG files into /layouts/partials/svg
 
-Opened SVG files in TextMate. 
+Open SVG files in TextMate. 
 
-Deleted the xml version and doctype declaration (1st three lines). 
+Delete the xml version and doctype declaration (1st three lines). 
 
-Replaced what immediately follows "svg" with this {{ with .size }} height="{{ . }}" {{ end }} style="enable-background:new 0 0 67 67; fill: {{ .color }};" version="1.1" viewBox="0 0 67 67" width="{{ .size }}" xml:space="preserve" -- quit before you reach xmlns="http://www.w3.org/2000/svg
+Replace what immediately follows "svg" with this {{ with .size }} height="{{ . }}" {{ end }} style="enable-background:new 0 0 67 67; fill: {{ .color }};" version="1.1" viewBox="0 0 67 67" width="{{ .size }}" xml:space="preserve" -- quit before you reach xmlns="http://www.w3.org/2000/svg
 
-Altered social-follow.html in TextMate by copying the last icon and changing it to reflect the new icon. 
+Alter social-follow.html in TextMate by copying the last icon and changing relevant text to reflect the new icon. Make sure you also change the icon name in the style tag. 
 
-Altered config.toml to include the new parameter and URL
+Alter config.toml to include the new parameter and URL
+
+Alter css/additional-social-icons.css to add style info for the new icons and their teeny-tiny open-new-window SVGs. 
