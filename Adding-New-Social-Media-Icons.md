@@ -5,6 +5,8 @@ Use [this](https://image.online-convert.com/convert-to-svg)
 
 Change filename to socialmedianame.svg
 
+Alternatively, create svgs yourself, using [these instructions.](https://github.com/sbellbooks/firstsite/wiki/How-to-make-a-new-SVG-social-media-icon-from-scratch)
+
 Drop SVG files into /layouts/partials/svg
 
 Open SVG files in TextMate. 
