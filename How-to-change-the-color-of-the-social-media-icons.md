@@ -1,0 +1,1 @@
+In css/additional-social-icons.css, change fill value to desired hex value. 
