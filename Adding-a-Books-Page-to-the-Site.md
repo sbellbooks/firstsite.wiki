@@ -1,2 +1,2 @@
-1. Use hugo new command. "hugo new books/book-name" -- ex. "hugo new books/hold-on-tight" 
-2. Enter the correct front matter and content 
+1. Use hugo new command. "hugo new books/book-name" -- ex. "hugo new books/hold-on-tight" Hugo will use the archetype "books" -- including all its folders -- to create a new set of directories under content/books. 
+2. Enter the correct front matter and content for all the relevant content files. 
