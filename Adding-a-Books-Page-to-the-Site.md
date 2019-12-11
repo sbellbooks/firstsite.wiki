@@ -1,3 +1,2 @@
-1. Use mkdir to create a new subdirectory within books, named for the book (i.e., Hold On Tight = hold-on-tight). 
-2. Use hugo new command to create a new file within the subdirectory. If structured properly the hugo new command will use the "books" archetype (with its correct front matter) as the basis of the book. The command is "hugo new books/book-name/book-name.md"
-3. Enter the correct front matter and content. 
+1. Use hugo new command. "hugo new books/book-name" -- ex. "hugo new books/hold-on-tight" 
+2. Enter the correct front matter and content 
