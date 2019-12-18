@@ -1,5 +1,4 @@
-1. Use mkdir to create a new subdirectory within series, named for the series (i.e., Returning Home = returning-home).
-2. Use hugo new command to create a new file within the subdirectory. If structured properly the hugo new command will use the "series" archetype (with its correct front matter) as the basis of the book. The command is "hugo new series/series-name/series-name.md"
-3. Enter the correct front matter and content. (Which includes a list of the seriesChildren.)
+1. Use hugo new command to create a new directory and index.md file. The command is "hugo new series/series-name"
+2. Enter the correct front matter and content. (Make sure you specify where you want the series included (on books page and/or series page).)
 
-IF YOU ARE MAKING A NEW SERIES, CREATE THE FIRST BOOK CHILD FIRST.
+MAKE SERIES FIRST, THEN FIRST BOOK IN SERIES.
