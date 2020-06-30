@@ -1,1 +1,1 @@
-At least in the case of adding Adobe fonts, adding a new font is an instance of 
+At least in the case of adding Adobe fonts, adding a new font is an instance of [Adding Custom Style Sheets](https://github.com/sbellbooks/firstsite/wiki/Adding-Custom-Style-Sheets)
