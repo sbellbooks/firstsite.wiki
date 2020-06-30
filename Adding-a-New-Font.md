@@ -1,1 +1,3 @@
 At least in the case of adding Adobe fonts, adding a new font is an instance of [Adding Custom Style Sheets](https://github.com/sbellbooks/firstsite/wiki/Adding-Custom-Style-Sheets)
+
+In the case of adding Adobe fonts, as explained in the link above, you must first add the font family and then define a class that applies it. The class definition can go in the same .css file that @import(s) the link where the font families are defined. See /static/css/caslon-pro-font.css for an example. 
