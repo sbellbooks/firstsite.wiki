@@ -10,4 +10,6 @@ For example, if your css files are static/css/custom.css and static/css/custom2.
 
 Specific instances: 
 
-Adding custom style sheets to [deal with MailChimp embedded forms.](https://github.com/sbellbooks/firstsite/wiki/Dealing-with-Mailchimp-embedded-forms) 
+Any time documentation tells you to include a link in your <head> file (as with adding new adobe fonts to your project, for example), you have to instead 1) create a .css file that @import(s) that link (see /static/css/caslon-pro-font.css); and 2) include that .css file in the config.toml list of custom .css files to access. (In the case of a font, you have to also define a .class that applies that font family -- for example, this is done in firstsite for .caslon in the caslon-pro-font.css.) 
+
+This process is also detailed here: Adding custom style sheets to [deal with MailChimp embedded forms.](https://github.com/sbellbooks/firstsite/wiki/Dealing-with-Mailchimp-embedded-forms) 
